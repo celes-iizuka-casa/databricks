@@ -1,0 +1,13 @@
+AWS版DatabricksのSTG・PRD環境において、Web TerminalからDatabricks CLIを使用したDABのデプロイを検討しています。
+
+Classic ComputeはDatabricks Runtime 16.4 LTS、Standard Access Mode（USER_ISOLATION）を使用する想定です。
+
+セキュリティおよび運用上の観点から、以下について確認させてください。
+
+1. Web Terminalで実行したBashコマンドやファイル操作を監査ログに記録する方法はありますか。
+2. Notebook（%sh）とWeb Terminalでは、OS上の実行権限、ファイルアクセス、ユーザー間の分離、監査範囲にどのような違いがありますか。
+3. CAN_ATTACH_TOを維持したまま、特定のユーザー・グループのみWeb Terminalの利用を制限できますか。
+4. Serverless ComputeでWeb Terminalの利用を個別に制限する方法はありますか。
+5. Web Terminal上に別途配置したDatabricks CLIを使用し、Service PrincipalによるOAuth M2M認証でDABをデプロイする方式は公式にサポートされていますか。
+
+公式に推奨されている設定方法や関連ドキュメントがあれば、併せてご教示いただけると助かります。
