@@ -1,0 +1,17 @@
+山本さん
+
+お疲れ様です。
+
+経営計画部PJのSTG環境におけるWeb CLI利用に向け、必要な設定および申請要否を調査しております。
+
+私の認識ではSTG環境の閲覧権限がないため、以下の現行設定をご共有いただけますでしょうか。
+
+・Web TerminalのOn/OffおよびEnforceの設定
+・対象Computeの種類、Runtime、Access Mode
+・DISABLE_WEB_TERMINALの設定状況（Classicの場合）
+・ABeam利用者・グループの登録状況およびComputeへの接続権限
+・TSUIDEに付与されているAccount、Workspace、Computeの管理権限
+
+既存の設計書や権限一覧がございましたら、そちらのご共有でも問題ございません。
+
+よろしくお願いいたします。
